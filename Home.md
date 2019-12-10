@@ -1,5 +1,7 @@
 ## _Welcome to the MyPolynom Wiki !_
 
+This project is about Polynoms and polynomial Complex Functions, creating and handling them in Java, including some useful functions (Drawing, Computing area, etc..).
+
 There are 4 Object's classes to do the main work. 
 
 1. **[Monom](https://github.com/YosefTwito/MyPolynom/wiki/Monom):** this is the basic object in my project, creating Monoms and handling it.
