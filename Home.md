@@ -1,1 +1,11 @@
-Welcome to the MyPolynom wiki!
+## _Welcome to the MyPolynom Wiki !_
+
+There are 4 Object's classes to do the main work. 
+
+1. **[Monom](https://github.com/YosefTwito/MyPolynom/wiki/Monom):** this is the basic object in my project, creating Monoms and handling it.
+
+2. **[Polynom](https://github.com/YosefTwito/MyPolynom/wiki/Polynom):** creating Polynoms using Monoms or Strings.
+
+3. **[ComplexFunction](https://github.com/YosefTwito/MyPolynom/wiki/Complex-Function):** creating ComplexFunctions using Monoms, Polynoms, and other ComplexFunctions.
+
+4. **[Functions_GUI](https://github.com/YosefTwito/MyPolynom/wiki/Functions-GUI):** The main purpose of my project is using the functions above to create a collection of functions and to visually draw it on canvas.
