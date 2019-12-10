@@ -24,7 +24,7 @@ Functions:
 1. add(Monom m): add m to our Monom.
 2. subtract(Monom m): to subtract m from our Monom.
 3. multiply(Monom m): to multiply to our Monom.
-4. equals(Monom other): check and return if other Monom equals to ours.
+4. equals (Object ot): check and return if ot function equals to ours.
 5. makeZero(): to make our Monom's value equal 0.
 6. IsZero(): to check and return if Monom equal 0.
 7. derivative(): returns new Monom which is the derivative of our Monom.
