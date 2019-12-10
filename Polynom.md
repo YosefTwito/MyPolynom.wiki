@@ -5,7 +5,8 @@
 * @author YosefTwito
 ***
 ## _The Polynom:_ 
-* Polynom implemented as a collection of Monoms, in the shape of an ArrayList<Monom>.
+### Polynom's parameters:
+1. Polynom implemented as a collection of Monoms, in the shape of an ArrayList<Monom>.
   
 ### The functions of the Polynom are:
 
