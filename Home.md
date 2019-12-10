@@ -11,3 +11,5 @@ There are 4 Object's classes to do the main work.
 3. **[ComplexFunction](https://github.com/YosefTwito/MyPolynom/wiki/Complex-Function):** creating ComplexFunctions using Monoms, Polynoms, and other ComplexFunctions.
 
 4. **[Functions_GUI](https://github.com/YosefTwito/MyPolynom/wiki/Functions-GUI):** The main purpose of my project is using the functions above to create a collection of functions and to visually draw it above a new window.
+
+![CanvasGUI](https://ibb.co/GFF4dmb)
