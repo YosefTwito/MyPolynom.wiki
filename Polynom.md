@@ -21,7 +21,7 @@ Functions:
 4. substract(Polynom_able p1): get a Polynom and subtract it from the our Polynom.
 5. subtract(Monom m1): get a Monom and subtract it from our polynom.
 6. multiply(Polynom_able p1): get a Polynom and Multiply it with our Polynom.
-7. equals(Polynom_able p1): get a Polynom and return true if the Polynoms are equal.
+7. equals (Object p1): check and return if ot function equals to ours.
 8. isZero(): return true if the Polynom is equal to 0.
 9. root(double x0, double x1, double eps): get x0 and x1 and return the intercept with
 the x axle by a offset of eps.
