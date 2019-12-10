@@ -12,3 +12,6 @@ There are 4 Object's classes to do the main work.
 
 4. **[Functions_GUI](https://github.com/YosefTwito/MyPolynom/wiki/Functions-GUI):** The main purpose of my project is using the functions above to create a collection of functions and to visually draw it above a new window.
 
+![Untitled](https://user-images.githubusercontent.com/57401163/70557882-6578ac00-1b8c-11ea-8b72-5dd3fa8391d2.png)
+
+
